@@ -13,7 +13,6 @@ frontend/dist/
 blockchain/cache/
 blockchain/out/
 blockchain/broadcast/
-blockchain/lib/
 
 # IDE
 .vs/
